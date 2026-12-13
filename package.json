@@ -1,0 +1,16 @@
+{
+  "name": "medqhub-core",
+  "version": "0.1.0",
+  "type": "module",
+  "private": true,
+  "description": "Build revision-safe practice and exam sessions with a Cairo-day activity tracker.",
+  "license": "MIT",
+  "exports": "./src/index.js",
+  "scripts": {
+    "test": "node --test",
+    "start": "node scripts/serve.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>MedQHub Core · Practice lab</title>
+    <link rel="stylesheet" href="/demo/style.css" />
+  </head>
+  <body>
+    <header>
+      <div>
+        <strong>MedQHub <em>Core</em></strong
+        ><span class="tag">Interactive demo</span>
+      </div>
+      <button id="theme" aria-pressed="false">Dark mode</button>
+    </header>
+    <main>
+      <div class="intro">
+        <div>
+          <p class="label">QUANTITATIVE REASONING</p>
+          <h1>Practice lab</h1>
+        </div>
+        <div class="tabs" aria-label="Session mode" role="group">
+          <button id="practice">Practice</button><button id="exam">Exam</button>
+        </div>
+      </div>
+      <section class="grid">
+        <article>
+          <div class="top">
+            <span id="number"></span><span id="type"></span>
+          </div>
+          <div class="track"><div id="bar"></div></div>
+          <h2 id="question" tabindex="-1"></h2>
+          <div id="options"></div>
+          <div role="status" id="feedback" hidden></div>
+          <nav>
+            <button id="back">Back</button
+            ><button id="next" class="primary">Next question →</button>
+          </nav>
+        </article>
+        <aside>
+          <p class="label">YOUR SESSION</p>
+          <h3 id="answered"></h3>
+          <div id="navigator"></div>
+          <p id="guide"></p>
+          <hr />
+          <dl>
+            <div>
+              <dt>Studied today</dt>
+              <dd id="today"></dd>
+            </div>
+            <div>
+              <dt>Day streak</dt>
+              <dd id="streak"></dd>
+            </div>
+            <div>
+              <dt>Due for review</dt>
+              <dd id="due"></dd>
+            </div>
+          </dl>
+          <button id="restart">New session</button>
+        </aside>
+      </section>
+      <footer>
+        <span id="saved"></span><span>Demo questions · Cairo calendar</span>
+      </footer>
+    </main>
+    <script type="module" src="/demo/app.js"></script>
+  </body>
+</html>
